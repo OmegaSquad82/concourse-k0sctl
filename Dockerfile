@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1.29
 # https://devhints.io/dockerfile
-FROM alpine:3.24.4 AS release
+FROM alpine:3.25.0 AS release
 
 ARG TARGETPLATFORM
 
