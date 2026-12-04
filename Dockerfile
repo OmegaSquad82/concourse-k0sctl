@@ -4,31 +4,31 @@ FROM alpine:3.25.0 AS release
 
 ARG TARGETPLATFORM
 
-# renovate: datasource=repology depName=alpine_3_24/bash versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/bash versioning=loose
 ENV BASH_VERSION="5.3.9-r1"
 
-# renovate: datasource=repology depName=alpine_3_24/coreutils versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/coreutils versioning=loose
 ENV COREUTILS_VERSION="9.11-r0"
 
-# renovate: datasource=repology depName=alpine_3_24/curl versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/curl versioning=loose
 ENV CURL_VERSION="8.23.0-r0"
 
-# renovate: datasource=repology depName=alpine_3_24/git versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/git versioning=loose
 ENV GIT_VERSION="2.54.1-r0"
 
-# renovate: datasource=repology depName=alpine_3_24/gnupg versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/gnupg versioning=loose
 ENV GNUPG_VERSION="2.4.9-r1"
 
-# renovate: datasource=repology depName=alpine_3_24/grep versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/grep versioning=loose
 ENV GREP_VERSION="3.12-r0"
 
-# renovate: datasource=repology depName=alpine_3_24/k0sctl versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/k0sctl versioning=loose
 ENV K0SCTL_VERSION="0.30.1-r2"
 
-# renovate: datasource=repology depName=alpine_3_24/mtr versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/mtr versioning=loose
 ENV MTR_VERSION="0.96-r2"
 
-# renovate: datasource=repology depName=alpine_3_24/openssl versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/openssl versioning=loose
 ENV OPENSSL_VERSION="3.5.10-r0"
 
 SHELL ["/bin/ash", "-euo", "pipefail", "-c"]
